@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.cs text eol=crlf
+*.txt text eol=crlf
+*.rsp text eol=crlf
+*.manifest text eol=crlf
+*.png binary
+*.wav binary

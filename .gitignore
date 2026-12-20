@@ -1,0 +1,27 @@
+# Keep generated snapshots, recordings and local state outside the repository.
+/src/*
+!/src/*.cs
+!/src/build.cmd
+!/src/verify.cmd
+!/src/App.rsp
+!/src/Quiet.manifest
+!/src/使用说明.txt
+!/src/Press.png
+!/src/gag.wav
+!/src/PressArt/
+/src/PressArt/*
+!/src/PressArt/*.py
+!/src/PressArt/rebuild.cmd
+*.qvl
+*.qvp
+*.qvk
+*.exe
+*.dll
+*.pdb
+*.log
+*.zip
+*.user
+.vs/
+.vscode/
+.env
+.env.*
